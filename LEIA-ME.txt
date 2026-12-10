@@ -1,0 +1,20 @@
+TETRADIS BUSINESS — PROTÓTIPO DE 5 PÁGINAS
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador (Chrome, Edge ou Firefox).
+3. Navegue pelo menu para acessar as cinco páginas.
+
+Imagem do hero atualizada com uma arte limpa, sem textos ou cards incorporados na imagem.\n\nPáginas incluídas:
+- index.html — Início
+- cursos.html — Catálogo com busca e filtro de categoria
+- curso.html — Detalhe do curso com abas
+- instrutores.html — Diretório de instrutores
+- empresas.html — Página B2B com formulário demonstrativo
+
+Observações:
+- Protótipo front-end estático, responsivo e navegável.
+- Botões de login, cadastro e inscrição exibem aviso demonstrativo.
+- Formulário B2B não envia dados para servidor.
+- Textos, métricas, cursos, instrutores e preços são conteúdo fictício para apresentação e devem ser validados com o cliente.
+- Fontes externas usam Google Fonts; sem conexão, entram fontes de fallback.
